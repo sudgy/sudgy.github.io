@@ -1,7 +1,8 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: math
 ---
-This is a website.  Let $\A$ be a type.
+Hi!  Currently this website only contains links to a few math PDFs that I wrote
+over the years.  I have plans for more in the future, but for now this is all
+there is.
+
+[sudgy's Math Documents](/documents/)
